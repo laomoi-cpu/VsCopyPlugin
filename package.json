@@ -25,8 +25,8 @@
     "keybindings": [
       {
         "command": "copyFileLineReference.copy",
-        "key": "ctrl+alt+k",
-        "mac": "cmd+alt+k",
+        "key": "ctrl+k",
+        "mac": "cmd+k",
         "when": "editorTextFocus"
       }
     ],
