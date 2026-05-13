@@ -12,7 +12,7 @@ Example output:
 
 1. Open a file in VS Code.
 2. Select one or more lines, or place the cursor on a line.
-3. Press `Ctrl+K` on Windows/Linux, or `Cmd+K` on macOS.
+3. Press `Ctrl+Alt+K` on Windows/Linux, or `Cmd+Alt+K` on macOS.
 
 You can also run `Copy: Copy File Line Reference` from the Command Palette or the editor context menu.
 
