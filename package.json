@@ -1,0 +1,50 @@
+{
+  "name": "copy-file-line-reference",
+  "displayName": "Copy File Line Reference",
+  "description": "Copy the current file path and selected line range as a reference.",
+  "version": "0.0.1",
+  "publisher": "local",
+  "engines": {
+    "vscode": "^1.85.0"
+  },
+  "categories": [
+    "Other"
+  ],
+  "activationEvents": [
+    "onCommand:copyFileLineReference.copy"
+  ],
+  "main": "./extension.js",
+  "contributes": {
+    "commands": [
+      {
+        "command": "copyFileLineReference.copy",
+        "title": "Copy File Line Reference",
+        "category": "Copy"
+      }
+    ],
+    "keybindings": [
+      {
+        "command": "copyFileLineReference.copy",
+        "key": "ctrl+alt+k",
+        "mac": "cmd+alt+k",
+        "when": "editorTextFocus"
+      }
+    ],
+    "menus": {
+      "editor/context": [
+        {
+          "command": "copyFileLineReference.copy",
+          "group": "navigation@100",
+          "when": "editorTextFocus"
+        }
+      ]
+    }
+  },
+  "scripts": {
+    "lint": "node --check extension.js",
+    "package": "vsce package"
+  },
+  "devDependencies": {
+    "@vscode/vsce": "^2.15.0"
+  }
+}
